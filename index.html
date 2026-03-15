@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Ghayth Ben Othmen - Full Stack Software Engineer specializing in React, Next.js, Laravel, and modern web development. Based in Djerba, Tunisia.">
+    <meta name="keywords"
+        content="Full Stack Developer, React, Next.js, Laravel, Web Development, Software Engineer, Tunisia">
+    <meta name="author" content="Ghayth Ben Othmen">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Ghayth Ben Othmen - Full Stack Software Engineer">
+    <meta property="og:description"
+        content="Full Stack Developer with expertise in React, Next.js, and Laravel. Creating scalable, secure, and user-friendly web solutions.">
+    <meta property="og:type" content="website">
+
+    <title>Ghayth Ben Othmen | Full Stack Software Engineer</title>
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <img src="assets/profile.jpg" alt="GB" class="logo-img">
+            </a>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div style="display: flex; align-items: center;">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon" id="themeIcon"></i>
+                </button>
+
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <!-- Background Blobs -->
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+
+        <div class="container hero-container">
+            <div class="hero-content fade-in">
+                <div class="status-badge">
+                    <span class="status-dot"></span> Available for new opportunities
+                </div>
+                <h1 class="hero-title">
+                    Hi, I'm <br>
+                    <span class="gradient-text">Ghayth Ben Othmen</span>
+                </h1>
+                <p class="hero-description">
+                    Senior-level <strong>Full Stack Engineer</strong> transforming complex requirements into robust,
+                    high-performance web applications. Specialized in the <strong>React/Next.js</strong> ecosystem and
+                    <strong>Laravel</strong> architectures.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        <i class="fas fa-layer-group"></i> View Case Studies
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <i class="fas fa-paper-plane"></i> Let's Collaborate
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-image-container fade-in">
+                <div class="profile-image-wrapper">
+                    <!-- Orbiting Icons -->
+                    <div class="orbit-container">
+                        <div class="orbit-item"><i class="fab fa-react"></i></div>
+                        <div class="orbit-item"><i class="fab fa-laravel"></i></div>
+                        <div class="orbit-item"><i class="fab fa-js"></i></div>
+                        <div class="orbit-item"><i class="fab fa-docker"></i></div>
+                        <div class="orbit-item"><i class="fab fa-html5"></i></div>
+                        <div class="orbit-item"><i class="fab fa-css3-alt"></i></div>
+                        <div class="orbit-item"><i class="fab fa-git-alt"></i></div>
+                        <div class="orbit-item"><i class="fab fa-node-js"></i></div>
+                    </div>
+
+                    <img src="assets/profile.jpg" alt="Ghayth Ben Othmen - Full Stack Engineer" class="profile-img">
+                    <div class="experience-badge">
+                        <span class="years">3+</span>
+                        <span class="text">Years of<br>Excellence</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Stack Marquee -->
+    <section class="tech-marquee-section">
+        <p class="marquee-title">Powering applications with modern technologies</p>
+        <div class="marquee-container">
+            <div class="marquee-content">
+                <div class="tech-item"><i class="fab fa-react"></i> React</div>
+                <div class="tech-item"><i class="fab fa-laravel"></i> Laravel</div>
+                <div class="tech-item"><i class="fab fa-js"></i> JavaScript</div>
+                <div class="tech-item"><i class="fab fa-html5"></i> HTML5</div>
+                <div class="tech-item"><i class="fab fa-css3-alt"></i> CSS3</div>
+                <div class="tech-item"><i class="fab fa-git-alt"></i> Git</div>
+                <div class="tech-item"><i class="fab fa-docker"></i> Docker</div>
+                <div class="tech-item"><i class="fab fa-php"></i> PHP</div>
+                <div class="tech-item"><i class="fab fa-node"></i> Node.js</div>
+                <div class="tech-item"><i class="fab fa-sass"></i> Sass</div>
+                <!-- Duplicate for seamless loop -->
+                <div class="tech-item"><i class="fab fa-react"></i> React</div>
+                <div class="tech-item"><i class="fab fa-laravel"></i> Laravel</div>
+                <div class="tech-item"><i class="fab fa-js"></i> JavaScript</div>
+                <div class="tech-item"><i class="fab fa-html5"></i> HTML5</div>
+                <div class="tech-item"><i class="fab fa-css3-alt"></i> CSS3</div>
+                <div class="tech-item"><i class="fab fa-git-alt"></i> Git</div>
+                <div class="tech-item"><i class="fab fa-docker"></i> Docker</div>
+                <div class="tech-item"><i class="fab fa-php"></i> PHP</div>
+                <div class="tech-item"><i class="fab fa-node"></i> Node.js</div>
+                <div class="tech-item"><i class="fab fa-sass"></i> Sass</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>About Me</h2>
+            </div>
+
+            <div class="about-content">
+                <div class="about-text fade-in">
+                    <h3>Full Stack Developer from Djerba, Tunisia</h3>
+                    <p>
+                        I'm a passionate Full Stack Developer with expertise in both frontend and backend technologies.
+                        I specialize in building modern, responsive web applications that deliver exceptional user
+                        experiences.
+                    </p>
+                    <p>
+                        My journey in web development has equipped me with a comprehensive skill set spanning from
+                        creating beautiful, interactive user interfaces to developing robust server-side applications
+                        and RESTful APIs.
+                    </p>
+                    <p>
+                        I'm proficient in modern frameworks like React, Next.js, and Vue.js for frontend development,
+                        and Laravel for backend solutions. I have hands-on experience with authentication systems,
+                        database management, and API integration.
+                    </p>
+
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <h4>3+</h4>
+                            <p>Years Experience</p>
+                        </div>
+                        <div class="stat-card">
+                            <h4>10+</h4>
+                            <p>Projects Completed</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-image fade-in">
+                    <div class="about-card">
+                        <h3><i class="fas fa-map-marker-alt"></i> Location</h3>
+                        <p>Djerba, Tunisia</p>
+
+                        <div class="languages">
+                            <h4><i class="fas fa-language"></i> Languages</h4>
+                            <div class="language-list">
+                                <div class="language-item">
+                                    <span>Arabic</span>
+                                    <span class="gradient-text">Native</span>
+                                </div>
+                                <div class="language-item">
+                                    <span>French</span>
+                                    <span class="gradient-text">Intermediate</span>
+                                </div>
+                                <div class="language-item">
+                                    <span>English</span>
+                                    <span class="gradient-text">Intermediate</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="languages" style="margin-top: 2rem;">
+                            <h4><i class="fas fa-graduation-cap"></i> Focus Areas</h4>
+                            <p style="margin-top: 1rem;">
+                                • Frontend Development<br>
+                                • Backend Development<br>
+                                • API Integration<br>
+                                • Database Management<br>
+                                • Authentication Systems
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Experience Section -->
+    <section class="education-experience section" id="experience">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Education <span class="accent-symbol">&</span> Experience</h2>
+                <p class="section-subtitle">
+                    My academic journey and professional development in the field of Information Technology.
+                </p>
+            </div>
+
+            <div class="timeline">
+                <!-- Timeline Item: Freelance -->
+                <div class="timeline-item fade-in">
+                    <div class="timeline-dot">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Freelance Full Stack Developer</h3>
+                        <h4>Upwork & Fiverr</h4>
+                        <div class="timeline-meta">
+                            <span><i class="far fa-calendar-alt"></i> 2021 – Present</span>
+                            <span><i class="fas fa-globe"></i> Remote</span>
+                        </div>
+                        <p class="timeline-description">
+                            Years of freelance experience working with international clients. Developed and delivered
+                            various web applications, providing end-to-end solutions using React, Next.js, and Laravel.
+                            Consistent track record of client satisfaction and successful project deliveries.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 1: Education -->
+                <div class="timeline-item fade-in">
+                    <div class="timeline-dot">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Bachelor's Degree in Computer Technologies – Information Systems Development</h3>
+                        <h4>Higher Institute of Technological Studies of Djerba</h4>
+                        <div class="timeline-meta">
+                            <span><i class="far fa-calendar-alt"></i> September 2023 – Present</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Djerba, Tunisia</span>
+                        </div>
+                        <p class="timeline-description">
+                            Specialization in Information Systems Development. In-depth learning of software
+                            engineering, database management, and modern web technologies.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 2: PFE Internship -->
+                <div class="timeline-item fade-in">
+                    <div class="timeline-dot">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>PFE Internship – Full Stack Developer</h3>
+                        <h4>TunisieBooking</h4>
+                        <div class="timeline-meta">
+                            <span><i class="far fa-calendar-alt"></i> January 2026 – Present</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Tunisia</span>
+                        </div>
+                        <p class="timeline-description">
+                            Development of a Human Resources (HR) management application featuring three distinct
+                            interfaces (Admin, Manager, Employee). Built with Laravel (Backend) and Next.js (Frontend).
+                            Integrated AI for biometric attendance tracking via Face ID.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 3: Web Developer Internship -->
+                <div class="timeline-item fade-in">
+                    <div class="timeline-dot">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Web Developer Internship</h3>
+                        <h4>TunisieBooking</h4>
+                        <div class="timeline-meta">
+                            <span><i class="far fa-calendar-alt"></i> January 2025 – February 2025</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Tunisia</span>
+                        </div>
+                        <p class="timeline-description">
+                            Developed a comprehensive hotel booking website. Designed a dashboard for managing
+                            establishments and reservations. Implemented dynamic search and filtering systems using
+                            Laravel, Next.js, and React. Team collaboration via Git.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 4: Hardware Internship -->
+                <div class="timeline-item fade-in">
+                    <div class="timeline-dot">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Introductory Internship – Maintenance Technician</h3>
+                        <h4>Info Select</h4>
+                        <div class="timeline-meta">
+                            <span><i class="far fa-calendar-alt"></i> January 2024 – February 2024</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Tunisia</span>
+                        </div>
+                        <p class="timeline-description">
+                            Responsible for maintenance and repair of computer systems. Diagnostic and complex
+                            resolution of hardware and software failures. Provided technical customer support and worked
+                            in a team environment.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills section" id="skills">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>My <span class="accent-symbol">Skills</span></h2>
+                <p class="section-subtitle">
+                    I've developed a diverse set of skills throughout my education and internships. Here are the
+                    technologies and tools I work with:
+                </p>
+            </div>
+
+            <div class="skills-grid">
+                <!-- Frontend Development -->
+                <div class="skill-category-card fade-in">
+                    <div class="category-header">
+                        <i class="fas fa-globe icon"></i>
+                        <h3>Frontend Development</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">HTML5</span>
+                        <span class="skill-tag">CSS3</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">React.js</span>
+                        <span class="skill-tag">Angular</span>
+                        <span class="skill-tag">Vue.js</span>
+                        <span class="skill-tag">Bootstrap</span>
+                        <span class="skill-tag">Tailwind CSS</span>
+                    </div>
+                </div>
+
+                <!-- Backend Development -->
+                <div class="skill-category-card fade-in">
+                    <div class="category-header">
+                        <i class="fas fa-server icon"></i>
+                        <h3>Backend Development</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">Express.js</span>
+                        <span class="skill-tag">Spring Boot</span>
+                        <span class="skill-tag">RESTful APIs</span>
+                        <span class="skill-tag">Laravel</span>
+                    </div>
+                </div>
+
+                <!-- Database Management -->
+                <div class="skill-category-card fade-in">
+                    <div class="category-header">
+                        <i class="fas fa-database icon"></i>
+                        <h3>Database Management</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">MongoDB</span>
+                        <span class="skill-tag">SQL Server</span>
+                        <span class="skill-tag">Database Design</span>
+                    </div>
+                </div>
+
+                <!-- Programming Languages -->
+                <div class="skill-category-card fade-in">
+                    <div class="category-header">
+                        <i class="fas fa-code icon"></i>
+                        <h3>Programming Languages</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">TypeScript</span>
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">C#</span>
+                        <span class="skill-tag">PHP</span>
+                        <span class="skill-tag">Python</span>
+                    </div>
+                </div>
+
+                <!-- Languages -->
+                <div class="skill-category-card fade-in">
+                    <div class="category-header">
+                        <i class="fas fa-language icon"></i>
+                        <h3>Languages</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Arabic (Native)</span>
+                        <span class="skill-tag">English (B2)</span>
+                        <span class="skill-tag">French (B1-B2)</span>
+                    </div>
+                </div>
+
+                <!-- Other Skills -->
+                <div class="skill-category-card fade-in">
+                    <div class="category-header">
+                        <i class="fas fa-layer-group icon"></i>
+                        <h3>Other Skills</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">GitHub</span>
+                        <span class="skill-tag">Object-Oriented Programming</span>
+                        <span class="skill-tag">Postman</span>
+                        <span class="skill-tag">Vite</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects section" id="projects">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Featured Projects</h2>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1: SAFER -->
+                <!-- Project 1: SAFER -->
+                <div class="project-card fade-in">
+                    <div class="project-body">
+                        <div class="project-header-row">
+                            <div>
+                                <div class="project-type">Web Application</div>
+                                <h3>SAFER (سافر)</h3>
+                            </div>
+                            <div class="project-actions">
+                                <a href="#" class="action-btn" aria-label="View Source Code"><i
+                                        class="fab fa-github"></i> Code</a>
+                                <a href="#" class="action-btn" aria-label="View Live Demo"><i
+                                        class="fas fa-external-link-alt"></i> Demo</a>
+                            </div>
+                        </div>
+                        <p class="project-description">
+                            A high-traffic travel booking platform featuring advanced search algorithms, real-time
+                            availability tracking, and secure multi-currency payment processing.
+                        </p>
+                        <div class="project-tech-minimal">
+                            <span>Laravel</span>
+                            <span>React</span>
+                            <span>Next.js</span>
+                            <span>MySQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: RH System -->
+                <!-- Project 2: RH System -->
+                <div class="project-card fade-in">
+                    <div class="project-body">
+                        <div class="project-header-row">
+                            <div>
+                                <div class="project-type">Enterprise System</div>
+                                <h3>RH Management System</h3>
+                            </div>
+                            <div class="project-actions">
+                                <a href="#" class="action-btn" aria-label="View Source Code"><i
+                                        class="fab fa-github"></i> Code</a>
+                                <a href="#" class="action-btn" aria-label="View Live Demo"><i
+                                        class="fas fa-external-link-alt"></i> Demo</a>
+                            </div>
+                        </div>
+                        <p class="project-description">
+                            Comprehensive Human Resources Management System designed to streamline employee data
+                            management, attendance tracking, and HR operations for modern organizations.
+                        </p>
+                        <div class="project-tech-minimal">
+                            <span>Laravel</span>
+                            <span>React</span>
+                            <span>MySQL</span>
+                            <span>REST API</span>
+                            <span>RBAC</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: POS System -->
+                <div class="project-card fade-in">
+                    <div class="project-body">
+                        <div class="project-header-row">
+                            <div>
+                                <div class="project-type">Mobile Application</div>
+                                <h3>Cafe & Restaurant POS</h3>
+                            </div>
+                            <div class="project-actions">
+                                <a href="#" class="action-btn" aria-label="View Source Code"><i
+                                        class="fab fa-github"></i> Code</a>
+                                <a href="#" class="action-btn" aria-label="View Live Demo"><i
+                                        class="fas fa-external-link-alt"></i> Demo</a>
+                            </div>
+                        </div>
+                        <p class="project-description">
+                            A Point of Sale (POS) mobile application for cafes and restaurants. Features include
+                            automated PDF invoice generation after order placement, comprehensive order history
+                            tracking, and full CRUD operations for efficient order management.
+                        </p>
+                        <div class="project-tech-minimal">
+                            <span>React Native</span>
+                            <span>Mobile App</span>
+                            <span>PDF Generation</span>
+                            <span>CRUD</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="certifications section" id="certifications">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Certifications</h2>
+            </div>
+
+            <!-- Category Filters -->
+            <div class="cert-filters fade-in">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="cybersecurity">Cybersecurity</button>
+                <button class="filter-btn" data-filter="ux-design">UX Design</button>
+                <button class="filter-btn" data-filter="it-support">IT Support</button>
+                <button class="filter-btn" data-filter="data-analytics">Data Analytics</button>
+                <button class="filter-btn" data-filter="cloud">Cloud</button>
+                <button class="filter-btn" data-filter="pm">Project Management</button>
+            </div>
+
+            <div class="certifications-grid">
+                <!-- CATEGORY: CYBERSECURITY -->
+                <div class="cert-category-header fade-in" data-category="cybersecurity">
+                    <h3><i class="fas fa-shield-alt"></i> Cybersecurity</h3>
+                </div>
+
+                <div class="cert-card fade-in" data-category="cybersecurity">
+                    <div class="cert-img-container">
+                        <img src="assets/certificates/Foundations of Cybersecurity.png"
+                            alt="Foundations of Cybersecurity Certificate" class="cert-img">
+                        <div class="cert-overlay">
+                            <span class="cert-preview-trigger"><i class="fas fa-search-plus"></i> View</span>
+                            <a href="https://www.coursera.org/account/accomplishments/verify/ARN54QJZM551"
+                                target="_blank" class="cert-verify-btn"><i class="fas fa-check-circle"></i> Verify</a>
+                        </div>
+                    </div>
+                    <div class="cert-details">
+                        <span class="cert-issuer"><i class="fab fa-google"></i> Google</span>
+                        <h3>Foundations of Cybersecurity</h3>
+                        <p>Core principles of cybersecurity, security domains, and ethical hacking fundamentals.</p>
+                    </div>
+                </div>
+
+                <div class="cert-card fade-in" data-category="cybersecurity">
+                    <div class="cert-img-container">
+                        <img src="assets/certificates/Assets, Threats, and Vulnerabilities.png"
+                            alt="Assets, Threats, and Vulnerabilities Certificate" class="cert-img">
+                        <div class="cert-overlay">
+                            <span class="cert-preview-trigger"><i class="fas fa-search-plus"></i> View</span>
+                            <a href="https://www.coursera.org/account/accomplishments/verify/WEEXTM62BAYU"
+                                target="_blank" class="cert-verify-btn"><i class="fas fa-check-circle"></i> Verify</a>
+                        </div>
+                    </div>
+                    <div class="cert-details">
+                        <span class="cert-issuer"><i class="fab fa-google"></i> Google</span>
+                        <h3>Assets, Threats, & Vulnerabilities</h3>
+                        <p>Identifying security threats, vulnerabilities, and implementing robust security controls.</p>
+                    </div>
+                </div>
+
+                <div class="cert-card fade-in" data-category="cybersecurity">
+                    <div class="cert-img-container">
+                        <img src="assets/certificates/Sound the Alarm Detection and Response.png"
+                            alt="Detection and Response Certificate" class="cert-img">
+                        <div class="cert-overlay">
+                            <span class="cert-preview-trigger"><i class="fas fa-search-plus"></i> View</span>
+                            <a href="https://www.coursera.org/account/accomplishments/verify/39PISXZ8T5XK"
+                                target="_blank" class="cert-verify-btn"><i class="fas fa-check-circle"></i> Verify</a>
+                        </div>
+                    </div>
+                    <div class="cert-details">
+                        <span class="cert-issuer"><i class="fab fa-google"></i> Google</span>
+                        <h3>Detection & Response</h3>
+                        <p>Incident response procedures, network traffic analysis, and using SIEM tools.</p>
+                    </div>
+                </div>
+
+                <div class="cert-card fade-in" data-category="cybersecurity">
+                    <div class="cert-img-container">
+                        <img src="assets/certificates/Automate Cybersecurity Tasks with Python.png"
+                            alt="Python & Automation Certificate" class="cert-img">
+                        <div class="cert-overlay">
+                            <span class="cert-preview-trigger"><i class="fas fa-search-plus"></i> View</span>
+                            <a href="https://coursera.org/verify/PUMHKJQMGY1P" target="_blank"
+                                class="cert-verify-btn"><i class="fas fa-check-circle"></i> Verify</a>
+                        </div>
+                    </div>
+                    <div class="cert-details">
+                        <span class="cert-issuer"><i class="fab fa-google"></i> Google</span>
+                        <h3>Security Automation</h3>
+                        <p>Python for log analysis and automated security workflows.</p>
+                    </div>
+                </div>
+
+                <div class="cert-card fade-in" data-category="cybersecurity">
+                    <div class="cert-img-container">
+                        <img src="assets/certificates/linux and sql.png" alt="Linux & SQL Certificate" class="cert-img">
+                        <div class="cert-overlay">
+                            <span class="cert-preview-trigger"><i class="fas fa-search-plus"></i> View</span>
+                            <a href="https://www.coursera.org/account/accomplishments/verify/RCXYIS8665WX"
+                                target="_blank" class="cert-verify-btn"><i class="fas fa-check-circle"></i> Verify</a>
+                        </div>
+                    </div>
+                    <div class="cert-details">
+                        <span class="cert-issuer"><i class="fab fa-google"></i> Google</span>
+                        <h3>Linux & SQL for Security</h3>
+                        <p>Bash scripting and database querying for security operations.</p>
+                    </div>
+                </div>
+
+                <div class="cert-card fade-in" data-category="cybersecurity">
+                    <div class="cert-img-container">
+                        <img src="assets/certificates/Manage Security Risks.png"
+                            alt="Security Risk Management Certificate" class="cert-img">
+                        <div class="cert-overlay">
+                            <span class="cert-preview-trigger"><i class="fas fa-search-plus"></i> View</span>
+                            <a href="https://www.coursera.org/account/accomplishments/verify/MJ6HGTGTJ3KF"
+                                target="_blank" class="cert-verify-btn"><i class="fas fa-check-circle"></i>
+                                Verify</a>
+                        </div>
+                    </div>
+                    <div class="cert-details">
+                        <span class="cert-issuer"><i class="fab fa-google"></i> Google</span>
+                        <h3>Manage Security Risks</h3>
+                        <p>Risk management frameworks and organizational policies.</p>
+                    </div>
+                </div>
+
+                <div class="cert-card fade-in" data-category="cybersecurity">
+                    <div class="cert-img-container">
+                        <img src="assets/certificates/security reseau.png" alt="Network Security Certificate"
+                            class="cert-img">
+                        <div class="cert-overlay">
+                            <span class="cert-preview-trigger"><i class="fas fa-search-plus"></i> View</span>
+                            <a href="https://www.coursera.org/account/accomplishments/verify/Y9JSO9FAS4XN"
+                                target="_blank" class="cert-verify-btn"><i class="fas fa-check-circle"></i>
+                                Verify</a>
+                        </div>
+                    </div>
+                    <div class="cert-details">
+                        <span class="cert-issuer"><i class="fab fa-google"></i> Google</span>
+                        <h3>Network Security</h3>
+                        <p>Securing network infrastructure and implementing defenses.</p>
+                    </div>
+                </div>
+
+
+                <!-- CATEGORY: UX DESIGN -->
+                <div class="cert-category-header fade-in" data-category="ux-design">
+                    <h3><i class="fas fa-paint-brush"></i> UX Design</h3>
+                </div>
+
+                <div class="cert-card fade-in" data-category="ux-design">
+                    <div class="cert-img-container">
+                        <img src="assets/certificates/foundations of user experience UX.png" alt="UX Design Certificate"
+                            class="cert-img">
+                        <div class="cert-overlay">
+                            <span class="cert-preview-trigger"><i class="fas fa-search-plus"></i> View</span>
+                            <a href="https://www.coursera.org/account/accomplishments/verify/OIOO9G15YXZ2"
+                                target="_blank" class="cert-verify-btn"><i class="fas fa-check-circle"></i>
+                                Verify</a>
+                        </div>
+                    </div>
+                    <div class="cert-details">
+                        <span class="cert-issuer"><i class="fab fa-google"></i> Google</span>
+                        <h3>Foundations of UX Design</h3>
+                        <p>Core principles of UX including user research and accessibility.</p>
+                    </div>
+                </div>
+
+                <!-- CATEGORY: IT SUPPORT -->
+                <div class="cert-category-header fade-in" data-category="it-support">
+                    <h3><i class="fas fa-tools"></i> IT Support</h3>
+                </div>
+
+                <div class="cert-card fade-in" data-category="it-support">
+                    <div class="cert-img-container">
+                        <img src="assets/certificates/technical support.png" alt="IT Support Certificate"
+                            class="cert-img">
+                        <div class="cert-overlay">
+                            <span class="cert-preview-trigger"><i class="fas fa-search-plus"></i> View</span>
+                            <a href="https://www.coursera.org/account/accomplishments/verify/FLL5CKDVUN7M"
+                                target="_blank" class="cert-verify-btn"><i class="fas fa-check-circle"></i>
+                                Verify</a>
+                        </div>
+                    </div>
+                    <div class="cert-details">
+                        <span class="cert-issuer"><i class="fab fa-google"></i> Google</span>
+                        <h3>IT Support Professional</h3>
+                        <p>Troubleshooting, networking, systems, and security essentials.</p>
+                    </div>
+                </div>
+
+                <!-- CATEGORY: DATA ANALYTICS -->
+                <div class="cert-category-header fade-in" data-category="data-analytics">
+                    <h3><i class="fas fa-chart-line"></i> Data Analytics</h3>
+                </div>
+
+                <div class="cert-card fade-in" data-category="data-analytics">
+                    <div class="cert-img-container">
+                        <img src="assets/certificates/foundations data data everywhere.png"
+                            alt="Data Analytics Foundations Certificate" class="cert-img">
+                        <div class="cert-overlay">
+                            <span class="cert-preview-trigger"><i class="fas fa-search-plus"></i> View</span>
+                            <a href="https://www.coursera.org/account/accomplishments/verify/N9NDXV53FWRQ"
+                                target="_blank" class="cert-verify-btn"><i class="fas fa-check-circle"></i>
+                                Verify</a>
+                        </div>
+                    </div>
+                    <div class="cert-details">
+                        <span class="cert-issuer"><i class="fab fa-google"></i> Google</span>
+                        <h3>Data, Data, Everywhere</h3>
+                        <p>Principles of data analysis and data-driven decision making.</p>
+                    </div>
+                </div>
+
+                <!-- CATEGORY: CLOUD COMPUTING -->
+                <div class="cert-category-header fade-in" data-category="cloud">
+                    <h3><i class="fas fa-cloud"></i> Cloud Computing</h3>
+                </div>
+
+                <div class="cert-card fade-in" data-category="cloud">
+                    <div class="cert-img-container">
+                        <img src="assets/certificates/AWS cloud.png" alt="AWS Cloud Certificate" class="cert-img">
+                        <div class="cert-overlay">
+                            <span class="cert-preview-trigger"><i class="fas fa-search-plus"></i> View</span>
+                            <a href="#" target="_blank" class="cert-verify-btn"><i class="fas fa-check-circle"></i>
+                                Verify</a>
+                        </div>
+                    </div>
+                    <div class="cert-details">
+                        <span class="cert-issuer"><i class="fab fa-aws"></i> Amazon Web Services</span>
+                        <h3>Cloud Practitioner Essentials</h3>
+                        <p>Foundational knowledge of AWS Cloud services and security.</p>
+                    </div>
+                </div>
+
+                <!-- CATEGORY: PROJECT MANAGEMENT -->
+                <div class="cert-category-header fade-in" data-category="pm">
+                    <h3><i class="fas fa-tasks"></i> Project Management</h3>
+                </div>
+
+                <div class="cert-card fade-in" data-category="pm">
+                    <div class="cert-img-container">
+                        <img src="assets/certificates/foundations of project management .png"
+                            alt="PM Foundations Certificate" class="cert-img">
+                        <div class="cert-overlay">
+                            <span class="cert-preview-trigger"><i class="fas fa-search-plus"></i> View</span>
+                            <a href="https://www.coursera.org/account/accomplishments/verify/T6J5HETWI57O"
+                                target="_blank" class="cert-verify-btn"><i class="fas fa-check-circle"></i>
+                                Verify</a>
+                        </div>
+                    </div>
+                    <div class="cert-details">
+                        <span class="cert-issuer"><i class="fab fa-google"></i> Google</span>
+                        <h3>Foundations of Project Management</h3>
+                        <p>Concepts of project management roles and methodologies.</p>
+                    </div>
+                </div>
+
+                <div class="cert-card fade-in" data-category="pm">
+                    <div class="cert-img-container">
+                        <img src="assets/certificates/Agile Project Management.png" alt="Agile PM Certificate"
+                            class="cert-img">
+                        <div class="cert-overlay">
+                            <span class="cert-preview-trigger"><i class="fas fa-search-plus"></i> View</span>
+                            <a href="https://www.coursera.org/account/accomplishments/verify/ZEQNRRJ8T2FU"
+                                target="_blank" class="cert-verify-btn"><i class="fas fa-check-circle"></i> Verify</a>
+                        </div>
+                    </div>
+                    <div class="cert-details">
+                        <span class="cert-issuer"><i class="fab fa-google"></i> Google</span>
+                        <h3>Agile Project Management</h3>
+                        <p>Agile frameworks, Scrum methodology, and team leadership.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Get In Touch</h2>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-intro fade-in">
+                    <p>
+                        I'm always open to discussing new projects, creative ideas, or opportunities to be part of your
+                        vision.
+                        Feel free to reach out through any of the channels below!
+                    </p>
+                </div>
+
+                <div class="contact-methods">
+                    <div class="contact-card fade-in">
+                        <div class="icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Email</h3>
+                        <p><a href="mailto:ghaythbenothmen@gmail.com">ghaythbenothmen@gmail.com</a></p>
+                    </div>
+
+                    <div class="contact-card fade-in">
+                        <div class="icon">
+                            <i class="fab fa-github"></i>
+                        </div>
+                        <h3>GitHub</h3>
+                        <p><a href="https://github.com/ghaythbenothmen" target="_blank"
+                                rel="noopener noreferrer">@ghaythbenothmen</a></p>
+                    </div>
+
+                    <div class="contact-card fade-in">
+                        <div class="icon">
+                            <i class="fab fa-linkedin"></i>
+                        </div>
+                        <h3>LinkedIn</h3>
+                        <p><a href="https://www.linkedin.com/in/benothmen-ghayth" target="_blank"
+                                rel="noopener noreferrer">benothmen-ghayth</a></p>
+                    </div>
+                </div>
+
+                <div class="contact-form fade-in">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required placeholder="Your Name">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" required placeholder="What's this about?">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" required
+                                placeholder="Tell me about your project or inquiry..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary form-submit">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Ghayth Ben Othmen</h3>
+                    <p>Full Stack Software Engineer passionate about creating innovative web solutions.</p>
+                    <div class="social-links">
+                        <a href="https://github.com/ghaythbenothmen" target="_blank" rel="noopener noreferrer"
+                            class="social-link" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/benothmen-ghayth" target="_blank" rel="noopener noreferrer"
+                            class="social-link" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="mailto:ghaythbenothmen@gmail.com" class="social-link" aria-label="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <p><a href="#home">Home</a></p>
+                    <p><a href="#about">About</a></p>
+                    <p><a href="#skills">Skills</a></p>
+                    <p><a href="#projects">Projects</a></p>
+                    <p><a href="#certifications">Certifications</a></p>
+                    <p><a href="#contact">Contact</a></p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Location</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Djerba, Tunisia</p>
+                    <p style="margin-top: 1rem;">
+                        <strong>Languages:</strong><br>
+                        Arabic (Native)<br>
+                        French (Intermediate)<br>
+                        English (Intermediate)
+                    </p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p> @Ghayth Ben Othmen<span class="gradient-text">
+                        < />
+                    </span> </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Certificate Preview Modal -->
+    <div class="cert-modal" id="certModal">
+        <div class="modal-content">
+            <span class="modal-close"><i class="fas fa-times"></i></span>
+            <img src="" alt="Certificate Preview" id="modalImg">
+        </div>
+    </div>
+
+    <!-- Custom Scripts -->
+    <script src="tilt-3d.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
